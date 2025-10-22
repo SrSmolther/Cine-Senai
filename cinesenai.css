@@ -1,0 +1,21 @@
+header {
+    text-align: center;
+}
+
+body {
+    color: white;
+    background-color: rgb(41, 46, 84);
+    text-align: justify;
+}
+
+.cinema1 {
+    border-radius: 30%;
+}
+.coluna1 {
+    align-items: center;
+}
+
+
+footer {
+    text-align: center;
+}
